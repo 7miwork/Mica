@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mica – Klinik für Neurologie & Psychiatrie</title>
+    <meta name="description" content="Mica – Ihre Klinik für Neurologie und Psychiatrie. Wir sind für Sie da.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Im Aufbau-Banner -->
+    <div class="construction-banner" id="constructionBanner">
+        <span>⚠️ Diese Website befindet sich im Aufbau. Inhalte sind Platzhalter.</span>
+        <button class="banner-close" onclick="closeBanner()" aria-label="Banner schließen">&times;</button>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <img src="images/logo.svg" alt="Mica Logo" width="48" height="48" onerror="this.style.display='none'">
+                <span class="logo-text">Mica</span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link">Start</a></li>
+                    <li><a href="#about" class="nav-link">Über uns</a></li>
+                    <li><a href="#services" class="nav-link">Leistungen</a></li>
+                    <li><a href="#team" class="nav-link">Team</a></li>
+                    <li><a href="#contact" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Menü öffnen">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-content">
+            <h1>Ihre Gesundheit liegt uns am Herzen</h1>
+            <p>Mica – Klinik für Neurologie & Psychiatrie. Modern, einfühlsam, kompetent.</p>
+            <a href="#contact" class="btn btn-primary">Termin vereinbaren</a>
+        </div>
+    </section>
+
+    <!-- Über uns -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2>Über unsere Klinik</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Die Mica Klinik steht für exzellente medizinische Versorgung in den Bereichen Neurologie und Psychiatrie. Unser erfahrenes Team aus Fachärzten, Therapeuten und Pflegekräften begleitet Sie auf Ihrem Weg zur Genesung.</p>
+                    <p>Wir verbinden modernste Diagnostik und Therapie mit einer menschlichen, wertschätzenden Atmosphäre. Bei uns stehen Sie als Mensch im Mittelpunkt.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">Bild: Klinikgebäude</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leistungen -->
+    <section class="section section-alt" id="services">
+        <div class="container">
+            <h2>Unsere Leistungen</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🧠</div>
+                    <h3>Neurologie</h3>
+                    <p>Diagnostik und Behandlung neurologischer Erkrankungen wie Schlaganfall, Epilepsie, Multiple Sklerose, Parkinson und Demenz.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💚</div>
+                    <h3>Psychiatrie</h3>
+                    <p>Stationäre und ambulante Behandlung psychischer Erkrankungen – von Depressionen und Angststörungen bis hin zu Psychosen.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔬</div>
+                    <h3>Diagnostik</h3>
+                    <p>Modernste bildgebende Verfahren, EEG, EMG, Labordiagnostik und neuropsychologische Testverfahren.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤝</div>
+                    <h3>Therapie</h3>
+                    <p>Individuelle Therapiepläne mit Medikation, Psychotherapie, Physiotherapie, Ergotherapie und Logopädie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section" id="team">
+        <div class="container">
+            <h2>Unser Team</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-image image-placeholder">Foto: [Name]</div>
+                    <h3>Prof. Dr. [Name]</h3>
+                    <p class="team-role">Chefarzt Neurologie</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-image image-placeholder">Foto: [Kollege]</div>
+                    <h3>Dr. [Kollege]</h3>
+                    <p class="team-role">Chefarzt Psychiatrie</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-image image-placeholder">Foto: [Name]</div>
+                    <h3>Dr. [Name]</h3>
+                    <p class="team-role">Fachärztin [Fachrichtung]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <h2>Kontakt</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p><strong>Mica Klinik</strong></p>
+                    <p>Musterstraße 123<br>12345 Musterstadt</p>
+                    <p>Tel: <a href="tel:+491234567890">+49 123 4567890</a></p>
+                    <p>E-Mail: <a href="mailto:info@mica-klinik.de">info@mica-klinik.de</a></p>
+                    <p><strong>Öffnungszeiten:</strong></p>
+                    <p>Mo–Fr: 08:00 – 18:00 Uhr<br>Sa: 09:00 – 13:00 Uhr</p>
+                </div>
+                <div class="contact-map">
+                    <div class="image-placeholder">Karte: Standort</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Mica Klinik. Alle Rechte vorbehalten.</p>
+            <ul class="footer-links">
+                <li><a href="#">Impressum</a></li>
+                <li><a href="#">Datenschutz</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
